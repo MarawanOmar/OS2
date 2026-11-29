@@ -1,4 +1,4 @@
-from nginx
-copy . .
-port 80:8082
+FROM nginx:alpine
+copy . /usr/share/nginx/html
 
+EXPOSE 80
